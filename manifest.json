@@ -1,0 +1,3 @@
+{"name":"Puntos Conesa","short_name":"Puntos Conesa","start_url":"./","display":"standalone",
+"background_color":"#2f482a","theme_color":"#2f482a",
+"icons":[{"src":"icono.png","sizes":"512x512","type":"image/png"}]}
